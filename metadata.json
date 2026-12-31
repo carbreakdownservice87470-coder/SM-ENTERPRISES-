@@ -1,0 +1,6 @@
+{
+  "name": "SM ENTERPRISES – Scrap Buyers Bangalore",
+  "description": "Trusted scrap buyers in Bangalore buying copper wire, metal scrap, construction waste, and industrial scrap with instant payment and doorstep pickup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
