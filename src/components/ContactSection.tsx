@@ -389,7 +389,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       rel="noopener noreferrer"
                       className="text-emerald-400 font-bold hover:underline block mt-0.5"
                     >
-                      +91 99801 87470 (Instant Chat)
+                      {BUSINESS_INFO.displayPhone} (Instant Chat)
                     </a>
                   </div>
                 </div>

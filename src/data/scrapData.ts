@@ -30,9 +30,9 @@ export const BUSINESS_INFO = {
   name: "SM ENTERPRISES",
   tagline: "Trusted Scrap Buyers in Bangalore",
   address: "Duo Heights Layout, AECS C Block, Chikka Begur, Bengaluru, Karnataka 560114, India",
-  phone: "+91 99801 87470",
-  displayPhone: "+91 99801 87470",
-  rawPhone: "919980187470",
+  phone: "+91 99000 04408",
+  displayPhone: "+91 99000 04408",
+  rawPhone: "919900004408",
   email: "syedsalman8747@gmail.com",
   operatingHours: "Monday – Sunday: 8:00 AM – 8:00 PM (365 Days Open)",
   geoCoordinates: {
