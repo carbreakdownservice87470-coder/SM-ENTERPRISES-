@@ -33,7 +33,7 @@ export const BUSINESS_INFO = {
   phone: "+91 99000 04408",
   displayPhone: "+91 99000 04408",
   rawPhone: "919900004408",
-  email: "syedsalman8747@gmail.com",
+  email: "Smenterprises050784@gmail.com",
   operatingHours: "Monday – Sunday: 8:00 AM – 8:00 PM (365 Days Open)",
   geoCoordinates: {
     lat: 12.8797,
